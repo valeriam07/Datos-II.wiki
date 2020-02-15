@@ -12,7 +12,13 @@ _Static relocation:_ El sistema operativo busca y modifica las referencias en la
 
 _Swapping:_ Cuando el limite de la memoria llega al máximo, al ingresar un nuevo elemento se intercambia por uno de los elementos que no están en uso para poder ejecutar el programa. 
 
-**Memoria virtual:** Cada programa tiene su propio espacio, el cual se separa en paginas. Se cargan a la memoria fisica los elementos de la memoria virtual que se necesitan en el momento mediante swapping, esto para que el programa vaya fuido. La memoria virtual es mas grande que la memoria física, el MMU realiza este proceso. 
+**Memoria virtual:** Cada programa tiene su propio espacio, el cual se separa en paginas. Se cargan a la memoria física los elementos de la memoria virtual que se necesitan en el momento mediante swapping, esto para que el programa vaya fuido. La memoria virtual es mas grande que la memoria física, el MMU realiza este proceso. 
+
+Memory layout: La estructura de la memoria de un programa, varia según el lenguaje y otras características. 
+
+
+
+
 
 
 
