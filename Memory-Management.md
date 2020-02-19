@@ -14,8 +14,9 @@ _Swapping:_ Cuando el limite de la memoria llega al máximo, al ingresar un nuev
 
 **Memoria virtual:** Cada programa tiene su propio espacio, el cual se separa en paginas. Se cargan a la memoria física los elementos de la memoria virtual que se necesitan en el momento mediante swapping, esto para que el programa vaya fuido. La memoria virtual es mas grande que la memoria física, el MMU realiza este proceso. 
 
-Memory layout: La estructura de la memoria de un programa, varia según el lenguaje y otras características. 
+_Memory layout:_ La estructura de la memoria de un programa, varia según el lenguaje y otras características. 
 
+Cuando se llama a una función se crea un nuevo frame, el conjunto de estos se llama _stack frame_ y es lo que compone el stack y se inserta en la pila. Cuando la ejecución de dicha función termina, se elimina el frame. Cada stack frame contiene las variables automáticas (variables locales), el numero de linea y la variable que ocupa los parámetros.
 
 
 
