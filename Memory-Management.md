@@ -16,7 +16,11 @@ _Swapping:_ Cuando el limite de la memoria llega al máximo, al ingresar un nuev
 
 _Memory layout:_ La estructura de la memoria de un programa, varia según el lenguaje y otras características. 
 
-Cuando se llama a una función se crea un nuevo frame, el conjunto de estos se llama _stack frame_ y es lo que compone el stack y se inserta en la pila. Cuando la ejecución de dicha función termina, se elimina el frame. Cada stack frame contiene las variables automáticas (variables locales), el numero de linea y la variable que ocupa los parámetros.
+**Stack:** Cuando se llama a una función se crea un nuevo frame, el conjunto de estos se llama _stack frame_ y es lo que compone el stack y se inserta en la pila. Cuando la ejecución de dicha función termina, se elimina el frame. Cada stack frame contiene las variables automáticas (variables locales), el numero de linea y la variable que ocupa los parámetros. El stack realiza el manejo de la memoria. En la pila solo se pueden guardar variables con tamaños conocidos. 
+
+_[Se les llama variables automáticas porque son transparentes para el programador]_
+
+Heap: Seccion del proceso de un layout de la memoria. El programador interactua directamente con el heap mediante un API, dependiendo del lenguaje (malloc, calloc, realloc, free) 
 
 
 
