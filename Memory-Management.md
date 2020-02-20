@@ -20,7 +20,7 @@ _Memory layout:_ La estructura de la memoria de un programa, varia según el len
 
 _[Se les llama variables automáticas porque son transparentes para el programador]_
 
-Heap: Seccion del proceso de un layout de la memoria. El programador interactua directamente con el heap mediante un API, dependiendo del lenguaje (malloc, calloc, realloc, free) 
+**Heap:** Sección del proceso de un layout de la memoria. El programador interactua directamente con el heap mediante un API, dependiendo del lenguaje (malloc, calloc, realloc, free). Se utiliza para bloques grandes de memoria que requieran retenerse durante largos periodos.
 
 
 
