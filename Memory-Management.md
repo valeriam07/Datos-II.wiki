@@ -22,6 +22,16 @@ _[Se les llama variables automáticas porque son transparentes para el programad
 
 **Heap:** Sección del proceso de un layout de la memoria. El programador interactua directamente con el heap mediante un API, dependiendo del lenguaje (malloc, calloc, realloc, free). Se utiliza para bloques grandes de memoria que requieran retenerse durante largos periodos.
 
+Punteros: Con los punteros el programador puede manipular la memoria. Un puntero guarda una dirección de memoria, es una variable cuyo valor es una dirección, apunta a otra dirección. 
+
+`|0x000A | counter | 5`    **int** counter = 5;
+
+`|0x000E |ptrCounter | 0x000A`     **int*** ptrCounter = 8 counter;
+
+
+
+
+
 
 
 
