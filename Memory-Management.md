@@ -28,12 +28,27 @@ Punteros: Con los punteros el programador puede manipular la memoria. Un puntero
 
 `|0x000E |ptrCounter | 0x000A`     **int*** ptrCounter = 8 counter;
 
+_Bad value:_ valor default de un puntero, cuando no se inicializa.
 
+_El operador *_ : identifica un puntero. 
 
+`count << ptrCounter << endl;` = dirección en la memoria (0x000A)
 
+`cout << *ptrCounter << endl;` = contenido al que apunta (5)
 
+_Shallow copy:_ copia de la direccion de memoria, no da el valor.
 
+`int value = 5;`
 
+`int *pointer = &value;`
+
+`pointer2 = pointer;`
+
+_Deep copy:_ copia el valor al que apunta.
+
+`pointer2 = malloc(sizeof(int));  //indica el tamaño de la nueva casilla`
+
+`*pointer2 = *pointer;`
 
 
 
