@@ -50,6 +50,23 @@ _Deep copy:_ copia el valor al que apunta.
 
 `*pointer2 = *pointer;`
 
+Una expresión como `int vec[5]` reserva un bloque contiguo de memoria (array)
+
+**Referencia:** es similar a un puntero
+
+`int temp = 25;`
+
+`int& reference = temp; `   guarda el espacio de la memoria de temp
+
+**Paso de parámetros:**
+
+_Por valor:_ la función llamada recibe una copia independiente de la variable, la original no se ve afectada
+
+_Por referencia:_ la función recibe una referencia o puntero del parámetro, se pueden observar los cambios hechos al completar la función. 
+
+
+
+
 
 
 
