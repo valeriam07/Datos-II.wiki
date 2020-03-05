@@ -25,6 +25,11 @@ _Agregación:_ Las partes existen por si solas, son independientes, lo que le pa
 
 **Diagrama de secuencia:** es similar a un diagrama de flujo, explica las conexiones de las funciones del código y el proceso que llevan las mismas en la ejecución.
 
+### Patrón de diseño
+
+Una solución re utilizable para resolver problemas recurrentes.
+
+_Patrón:_ una regularidad discernible en un diseño.
 
 
 
